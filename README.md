@@ -19,6 +19,8 @@ My approach emphasizes:
 
 Public examples will use generic scenarios and independently written instructions rather than proprietary employer documentation.
 
+**[Explore the public AI-assisted support workflow example](ai-support-workflows/README.md)** — Independently written global standards, a generic diagnostic workflow, and evaluation scenarios. No internal employer material is reproduced.
+
 ## Selected projects
 
 | Project | Purpose |
